@@ -1,0 +1,3 @@
+split in many files 
+sort splitted files individually 
+apply k way merge like merge sort using min heap by keeping 1 pointer at start of file 
